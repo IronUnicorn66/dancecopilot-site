@@ -1,0 +1,9 @@
+{
+  "applicationId": "cn.dancecopilot.app",
+  "version": "1.0.7",
+  "minimumSdk": 24,
+  "releaseNotes": {
+    "zh": "优化安卓横屏练习布局，八拍缩略图保持四列两行，循环跟练控件随可用高度调整。",
+    "en": "Improved the Android landscape layout. Beat thumbnails stay in four columns and two rows, and loop practice controls adjust to the available height."
+  }
+}
