@@ -8,11 +8,52 @@
     <title>邀请好友 / Invite friends · DanceCopilot</title>
     <meta
       name="description"
-      content="扒舞搭子技术支持。使用问题、会员问题或功能建议请发邮件至 ironunicorn@163.com。"
+      content="打开扒舞搭子邀请链接，或下载 iOS 和安卓应用。"
     />
     <link rel="icon" href="../assets/favicon.png" type="image/png" />
     <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
     <link rel="stylesheet" href="../styles.css" />
+    <style>
+      main { padding: 26px 0 40px; }
+      .invite-layout { width: min(620px, calc(100% - 32px)); display: grid; gap: 16px; }
+      .invitation, .downloads { padding: 24px 28px; border-radius: 18px; }
+      .invitation { background: #edf4fd; border: 1px solid #d3e2f6; color: #152d4e; }
+      h1 { font-size: clamp(1.5rem, 5vw, 1.95rem); line-height: 1.25; }
+      .intro { color: #354d69; margin: 8px 0 0; line-height: 1.55; }
+      .intro strong { color: #174b89; white-space: nowrap; }
+      .open-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-top: 16px; }
+      .open-button { background: #275e9e; letter-spacing: 0; font-size: 15px; }
+      .invite-code, .guidance, details p { color: #45576a; font-size: 14px; overflow-wrap: anywhere; }
+      .invite-code { margin: 0; max-width: 100%; }
+      .invite-code:has(#code:empty), .open-row:has(#open-app[hidden]):has(#code:empty) { display: none; }
+      #code { font-family: ui-monospace, monospace; }
+      .guidance { margin: 12px 0 0; }
+      .wechat { border-top: 1px solid #d3e2f6; margin-top: 16px; padding-top: 5px; }
+      summary { cursor: pointer; padding: 10px 0; min-height: 44px; color: #354d69; font-weight: 600; font-size: 14px; }
+      details p { margin: 0 0 8px; }
+      .downloads { background: white; border: 1px solid var(--outline); }
+      .downloads h2 { margin: 0; font-size: 1.4rem; line-height: 1.35; color: #1c2a3c; }
+      .install-note { margin: 4px 0 0; color: #586476; font-size: 14px; }
+      .downloads h3 { margin: 17px 0 6px; color: #444f60; font-size: .85rem; font-weight: 650; }
+      .android-links { display: grid; gap: 8px; }
+      .download { display: flex; min-height: 46px; align-items: center; justify-content: space-between; gap: 14px;
+        padding: 11px 14px; border: 1px solid #c7d4e4; border-radius: 10px; background: #f7fafe;
+        color: #1f4676; line-height: 1.4; font-size: 1rem; font-weight: 600; }
+      .download:hover { text-decoration: none; background: #edf4fc; border-color: #91afcf; }
+      .download-label { min-width: 0; }
+      .download small { display: block; margin-top: 2px; color: #53647a; font-size: .8rem; font-weight: 400; }
+      .link-arrow { flex: none; font-size: 18px; font-weight: 500; }
+      .rules { padding: 0 4px; }
+      .rules summary { color: #49576b; }
+      a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid #1e66b1; outline-offset: 3px; }
+      @media (max-width: 640px) {
+        main { padding-top: 16px; }
+        .invite-layout { gap: 12px; }
+        .invitation, .downloads { padding: 17px 18px; border-radius: 14px; }
+        .invitation { padding-bottom: 6px; }
+        .wechat { margin-top: 12px; }
+      }
+    </style>
   </head>
   <body>
     <header class="site-header">
@@ -47,21 +88,81 @@
       </div>
     </header>
 
-    <main><div class="wrap"><header class="hero"><h1 lang="zh-CN">邀请好友，一起练舞</h1><h1 lang="en">Practice together with an invitation</h1>
-<aside class="note" aria-label="微信打开指引 / Open from WeChat">
-  <p lang="zh-CN"><strong>在微信里打开此链接？</strong><br />点右上角「…」，将菜单第一排向左滑，选择「用默认浏览器打开」。</p>
-  <p lang="en"><strong>Opened this link in WeChat?</strong><br />Tap “…” at the top right, swipe left on the first row of the menu, then choose “Open in Default Browser”.</p>
-  <p lang="zh-CN">如果打开的是浏览器网页，再点下方「在 DanceCopilot 中打开」。请保留当前完整链接。</p>
-  <p lang="en">If a browser page appears, tap “Open DanceCopilot” below. Keep the full invitation or reward link.</p>
-</aside>
-<p lang="zh-CN">首次通过邀请链接联网打开 App，登录后自动领取，双方各获赠 2 点。每个账号限领一次；邀请人每个月最多获得 10 点，达到上限不影响好友领取。领取无需导入素材，也不扣点。</p><p lang="en">Open an invitation link in the app while online. After you sign in, your first invitation is claimed automatically and you both receive 2 credits. Each account can claim once. Inviters earn up to 10 credits per month; reaching this limit does not affect the friend’s reward. No material import or credit spending is required.</p></header>
-<section class="contact-card"><p id="code" aria-live="polite"></p><p id="invalid" hidden><span lang="zh-CN">链接无效，请向分享者索取完整链接。</span><span lang="en">Invalid link. Ask the sender for the complete link.</span></p><p><a class="button" id="open-app" hidden><span lang="zh-CN">在 DanceCopilot 中打开</span><span lang="en">Open DanceCopilot</span></a></p><p id="open-help" hidden role="status"><span lang="zh-CN">如果浏览器询问是否打开“扒舞搭子”，请点“确定”。若已错过提示，可回到收到链接的地方重新点开。安卓也可以在系统设置中打开“扒舞搭子 → 默认打开”，允许打开 dancecopilot.cn 的链接。</span><span lang="en">If your browser asks to open DanceCopilot, confirm the prompt. If you missed it, tap the original link where you received it. On Android, you can also enable dancecopilot.cn in the app’s “Open by default” settings.</span></p><p><a class="button" href="https://apps.apple.com/app/id6810995273"><span lang="zh-CN">下载 iOS 应用</span><span lang="en">Get the iOS app</span></a></p><p lang="zh-CN">安装 DanceCopilot 后，再次打开原链接。安卓使用邮箱验证码登录，iOS 使用 Apple 登录。TestFlight 邀请和活动仅在测试版内有效。</p><p lang="en">After installing DanceCopilot, reopen the original link. Sign in by email on Android or with Apple on iOS. TestFlight invitations and campaigns are available only in the beta.</p></section></div></main>
+    <main>
+      <div class="wrap invite-layout">
+        <section class="invitation" aria-labelledby="invite-heading">
+          <h1 id="invite-heading">
+            <span lang="zh-CN">邀请好友，一起练舞</span>
+            <span lang="en">Practice together with an invitation</span>
+          </h1>
+          <p class="intro">
+            <span lang="zh-CN">通过这条邀请链接首次领取奖励，你和好友各得 <strong>2 点</strong>。</span>
+            <span lang="en">Claim your first invitation and you and your friend each get <strong>2 credits</strong>.</span>
+          </p>
+          <div class="open-row">
+            <a class="button open-button" id="open-app" hidden>
+              <span lang="zh-CN">在 DanceCopilot 中打开</span><span lang="en">Open DanceCopilot</span>
+            </a>
+            <p class="invite-code"><span lang="zh-CN">邀请码</span><span lang="en">Invite code</span> <bdi id="code" aria-live="polite"></bdi></p>
+          </div>
+          <p id="invalid" class="guidance" hidden>
+            <span lang="zh-CN">链接无效，请向分享者索取完整链接。</span>
+            <span lang="en">Invalid link. Ask the sender for the complete link.</span>
+          </p>
+          <p id="open-help" class="guidance" hidden role="status">
+            <span lang="zh-CN">如果浏览器询问是否打开“扒舞搭子”，请点“确定”。若已错过提示，可回到收到链接的地方重新点开。安卓也可以在系统设置中打开“扒舞搭子 → 默认打开”，允许打开 dancecopilot.cn 的链接。</span>
+            <span lang="en">If your browser asks to open DanceCopilot, confirm the prompt. If you missed it, tap the original link where you received it. On Android, you can also enable dancecopilot.cn in the app’s “Open by default” settings.</span>
+          </p>
+          <details class="wechat" id="wechat-guide">
+            <summary><span lang="zh-CN">在微信里怎么打开？</span><span lang="en">Opening this link in WeChat?</span></summary>
+            <p><span lang="zh-CN">点右上角「…」，将菜单第一排向左滑，选择「用默认浏览器打开」。如果打开的是浏览器网页，再点「在 DanceCopilot 中打开」。请保留当前完整链接。</span><span lang="en">Tap “…” at the top right, swipe left on the first row of the menu, then choose “Open in Default Browser”. If a browser page appears, tap “Open DanceCopilot”. Keep the full invitation link.</span></p>
+          </details>
+        </section>
+
+        <section class="downloads" aria-labelledby="downloads-heading">
+          <h2 id="downloads-heading"><span lang="zh-CN">下载扒舞搭子</span><span lang="en">Download DanceCopilot</span></h2>
+          <p class="install-note"><span lang="zh-CN">安装后，再次打开原邀请链接即可继续。</span><span lang="en">After installing the app, reopen your original invitation link.</span></p>
+
+          <h3>iPhone / iPad</h3>
+          <a class="download" id="ios-download" href="https://apps.apple.com/app/id6810995273">
+            <span class="download-label"><span lang="zh-CN">在 App Store 下载</span><span lang="en">Download on the App Store</span></span>
+            <span class="link-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <h3><span lang="zh-CN">安卓</span><span lang="en">Android</span></h3>
+          <div class="android-links">
+            <a class="download" id="pgyer-download" href="https://www.pgyer.com/dancecopilot">
+              <span class="download-label"><span lang="zh-CN">蒲公英直接下载</span><span lang="en">Download via PGYER</span></span>
+              <span class="link-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="download" id="github-download" href="https://github.com/IronUnicorn66/dancecopilot-releases/releases/download/android-v1.0.7-b27/DanceCopilot.apk">
+              <span class="download-label">
+                <span lang="zh-CN">GitHub Releases 下载</span><span lang="en">Download from GitHub Releases</span>
+                <small><span lang="zh-CN">建议海外用户使用</span><span lang="en">Recommended outside mainland China</span></small>
+              </span>
+              <span class="link-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </section>
+
+        <details class="rules">
+          <summary><span lang="zh-CN">邀请奖励规则</span><span lang="en">Invitation reward details</span></summary>
+          <p><span lang="zh-CN">首次通过邀请链接联网打开 App，登录后自动领取，双方各获赠 2 点。每个账号限领一次；邀请人每个月最多获得 10 点，达到上限不影响好友领取。领取无需导入素材，也不扣点。</span><span lang="en">Open an invitation link in the app while online. After you sign in, your first invitation is claimed automatically and you both receive 2 credits. Each account can claim once. Inviters earn up to 10 credits per month. Reaching this limit does not affect the friend’s reward. No material import or credit spending is required.</span></p>
+          <p><span lang="zh-CN">安卓使用邮箱验证码登录，iOS 使用 Apple 登录。</span><span lang="en">Sign in by email on Android or with Apple on iOS.</span></p>
+        </details>
+      </div>
+    </main>
     <footer class="site-footer">
       <div class="wrap">
         <span>扒舞搭子 / DanceCopilot</span>
         <a href="mailto:ironunicorn@163.com">ironunicorn@163.com</a>
       </div>
     </footer>
+    <script>
+      if (/MicroMessenger/i.test(navigator.userAgent)) {
+        document.getElementById("wechat-guide").open = true;
+      }
+    </script>
     <script src="../lang.js"></script>
     <script src="../reward-link.js?v=android-3"></script>
   </body>

@@ -6,11 +6,12 @@
     <title>支持 / Support · 扒舞搭子 / DanceCopilot</title>
     <meta
       name="description"
-      content="扒舞搭子技术支持。使用问题、会员问题或功能建议请发邮件至 ironunicorn@163.com。"
+      content="扒舞搭子 iOS 与安卓使用帮助：视频练习、点数、会员恢复、邀请与活动，以及开发者联系方式。"
     />
     <link rel="icon" href="../assets/favicon.png" type="image/png" />
     <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
     <link rel="stylesheet" href="../styles.css" />
+    <style>section[id] { scroll-margin-top: 8rem; }</style>
   </head>
   <body>
     <header class="site-header">
@@ -48,57 +49,86 @@
     <main>
       <div class="wrap">
         <header class="hero">
-          <p class="kicker" lang="zh-CN">技术支持</p>
-          <p class="kicker" lang="en">Support</p>
-          <h1 lang="zh-CN">联系开发者</h1>
-          <h1 lang="en">Contact the developer</h1>
-          <p class="lede" lang="zh-CN">
-            使用问题、会员问题或功能建议，请发邮件。我们会通过同一邮箱回复。
-          </p>
-          <p class="lede" lang="en">
-            For help with the app, membership questions, or feature
-            suggestions, send an email. Replies come from the same address.
-          </p>
+          <h1 lang="zh-CN">使用支持</h1>
+          <h1 lang="en">Support</h1>
+          <p class="lede" lang="zh-CN">查找练习、点数、会员与邀请问题的处理方法，或直接联系开发者。</p>
+          <p class="lede" lang="en">Find help with practice, credits, membership and invitations, or contact the developer.</p>
+          <div class="page-links">
+            <a href="#practice"><span lang="zh-CN">视频与练习</span><span lang="en">Videos and practice</span></a>
+            <a href="#credits"><span lang="zh-CN">点数、购买与恢复</span><span lang="en">Credits, purchases and recovery</span></a>
+            <a href="#rewards"><span lang="zh-CN">邀请与活动</span><span lang="en">Invitations and campaigns</span></a>
+            <a href="#contact"><span lang="zh-CN">联系开发者</span><span lang="en">Contact</span></a>
+          </div>
         </header>
-
-        <section class="contact-card">
-          <h2 lang="zh-CN">点数与邀请（测试版）</h2><h2 lang="en">Credits &amp; invitations (beta)</h2>
-          <p lang="zh-CN">以下规则适用于最新 TestFlight 点数测试版。测试余额不会带入正式版。</p><p lang="en">These rules apply to the latest TestFlight beta with credits enabled. Test balances do not transfer to the public release.</p>
-          <h3 lang="zh-CN">新用户与素材解锁</h3><h3 lang="en">New users and material unlocks</h3>
-          <p lang="zh-CN">首次启动 App 赠送 3 点，无需登录即可使用；老用户保留原有剩余额度。1 点解锁 1 份外部素材，重复练习和导出不再扣点。双视频对比左侧是要学习的参考舞蹈视频，右侧是自己的练习视频；添加或更换右侧练习视频不额外扣点。左侧换成尚未解锁的新素材，成功后扣 1 点；将练习视频单独用于建立练习或生成直拍时，再按该素材是否已解锁判断。</p>
-          <p lang="en">New users receive 3 credits on first launch, usable without signing in. Existing users keep their remaining balance. One credit unlocks one external material; repeat practice and exports use no extra credits. In two-video comparison, the reference dance is on the left and your practice video is on the right. Adding or replacing the practice video costs no extra credits. Replacing the reference with a new, locked material costs 1 credit after success. If you separately use your practice video to create a practice project or a person-tracking solo video, charging depends on whether that material is already unlocked.</p>
-          <h3 lang="zh-CN">邀请与活动</h3><h3 lang="en">Invitations and campaigns</h3>
-          <p lang="zh-CN">首次通过邀请链接联网打开 App，登录后自动领取 2 点，邀请人也获得 2 点。受邀奖励每个账号限领一次；邀请人每个月最多获得 10 点，达到上限不影响好友领取。新用户赠送与邀请奖励独立，领取邀请奖励无需导入素材，也不扣点。通过活动链接领取赠送点数，具体以活动说明为准。</p>
-          <p lang="en">Open your first invitation link in the app while online and sign in to automatically receive 2 credits. The inviter also receives 2 credits. Each account can receive an invitation reward once. Inviters earn up to 10 credits per month; reaching the limit does not affect the friend’s reward. New-user credits and invitation rewards are separate. No material import or credit spending is required to claim. Claim campaign credits through a campaign link; see the campaign details for its terms.</p>
-          <h3 lang="zh-CN">登录、联网与点数记录</h3><h3 lang="en">Sign-in, connectivity and credit history</h3>
-          <p lang="zh-CN">购买点数、领取邀请或活动奖励、恢复账号余额需要 Apple 登录和联网。绑定点数账号后，解锁新素材需要联网；已解锁素材可离线使用。点数永久有效。记录按时间显示“增加点数”和“使用点数”；增加记录保留来源，成功扣点才生成使用记录。迁移前只有剩余额度时显示为“继承试用点数”，不补造历史消费记录。</p>
-          <p lang="en">Buying credits, claiming invitation or campaign rewards, and restoring an account balance require Sign in with Apple and an internet connection. After linking a credit account, unlocking new materials requires internet; unlocked materials work offline. Credits never expire. History shows Credits added and Credits used by date, with sources for additions and a separate entry for each successful debit. A migrated remaining balance is shown as Inherited trial credits, without inventing past spending records.</p>
-          <h3 lang="zh-CN">领取与到账问题</h3><h3 lang="en">Claim and balance issues</h3>
-          <p lang="zh-CN">安装后邀请未识别：重新打开原链接，登录后自动领取；取消登录不会发奖，联网失败可重试，重复打开不会重复发奖。已付款未到账：使用原 Apple 账号登录，在“点数与高级功能”中联网打开“点数补发”，不要重复购买。退款仅撤回对应购买的未使用点数，已解锁素材保留，购买记录保留退款状态。</p>
-          <p lang="en">If an invitation is missed after installation, reopen the original link and sign in to claim automatically. Canceling sign-in grants no reward; retry after a connection failure. Reopening a link does not grant duplicate rewards. Paid but not credited: sign in with your original Apple account and open Missing credits in Credits &amp; advanced features while online. Do not purchase again. Refunds revoke unused credits from that purchase, keep unlocked materials, and remain marked on the purchase record.</p>
-        </section>
-        <section class="contact-card">
-          <h2 lang="zh-CN">服务说明</h2><h2 lang="en">Service information</h2>
-          <p lang="zh-CN">请使用你有权导入、练习和分享的素材。视频、音频和练习笔记在本机处理；点数账号仅处理提供余额、交易、奖励与解锁服务所需的数据。永久会员和点数分别购买，不互相抵扣或退款换购；购买价格与可用功能以 App 内展示为准。</p>
-          <p lang="en">Use materials you have the right to import, practice with and share. Videos, audio and practice notes are processed on device. Credit accounts process the data needed for balances, transactions, rewards and unlocks. Lifetime Membership and credits are separate purchases and cannot be offset against or exchanged for each other through refunds. Prices and available features are shown in the app.</p>
-          <p lang="zh-CN">iOS 应用使用 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple 标准最终用户许可协议</a>。数据处理、账号删除和联系方法见<a href="../privacy/">隐私政策</a>。</p>
-          <p lang="en">The iOS app uses <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple’s Standard End User License Agreement</a>. See the <a href="../privacy/">Privacy Policy</a> for data handling, account deletion and contact information.</p>
-        </section>
-        <section class="contact-card">
-          <p lang="zh-CN">邮箱</p>
-          <p lang="en">Email</p>
-          <a class="button" href="mailto:ironunicorn@163.com"
-            >ironunicorn@163.com</a
-          >
-        </section>
-
-        <p class="note" lang="zh-CN">
-          终身会员的购买、恢复购买和退款由 Apple 处理。也可在应用内打开「反馈与联系」。
-        </p>
-        <p class="note" lang="en">
-          Lifetime membership purchases, restorations, and refunds are handled
-          by Apple. You can also use Feedback &amp; contact in the app.
-        </p>
+        <article class="doc">
+          <section id="practice">
+            <h2 lang="zh-CN">视频与练习</h2>
+          <h2 lang="en">Videos and practice</h2>
+            <h3 lang="zh-CN">如何开始练习？</h3>
+          <h3 lang="en">How do I start practicing?</h3>
+            <p lang="zh-CN">可以先打开内置示例，也可以从相册或文件中选择自己的舞蹈视频。建立练习后，可按八拍定位动作、调整速度、镜像播放或循环跟练。回来时，从视频库打开同一素材即可继续。</p>
+          <p lang="en">Start with a built-in sample, or choose a dance video from Photos or Files. Once your practice project is ready, use the eight-count ruler, change speed, mirror the video or loop a section. Reopen it from your video library to continue.</p>
+            <h3 lang="zh-CN">哪些操作会用掉 1 点？</h3>
+          <h3 lang="en">When does an action cost one credit?</h3>
+            <p lang="zh-CN">一份新的外部素材首次成功建立练习、设为左侧参考舞蹈视频，或生成跟踪人物的直拍时，使用 1 点。再次练习、重新分析、导出同一素材，或更换右侧对比用的练习视频，都不额外扣点。取消或失败会释放预留点数。</p>
+          <p lang="en">One credit unlocks a new external video the first time you successfully create a practice project, use it as the left-hand reference in a comparison, or generate a tracked solo video. Reusing or exporting that video and replacing the right-hand practice video cost no extra credits. A canceled or failed operation releases any reserved credit.</p>
+            <h3 lang="zh-CN">跟练时为什么要打开相机和麦克风？</h3>
+          <h3 lang="en">Why does practice need the camera or microphone?</h3>
+            <p lang="zh-CN">跟练镜子只用前置相机。开始录制跟练视频时，还需要麦克风录下现场声音。可在系统设置中为扒舞搭子开启相应权限。已经导入的视频可以照常播放和练习。</p>
+          <p lang="en">The practice mirror uses the front camera. Recording a practice video also needs the microphone for live sound. You can enable either permission in your device settings. Videos you’ve imported remain available for playback and practice.</p>
+          </section>
+          <section id="credits">
+            <h2 lang="zh-CN">点数、购买与恢复</h2>
+          <h2 lang="en">Credits, purchases and recovery</h2>
+            <h3 lang="zh-CN">怎样领取 3 点？哪些功能能离线用？</h3>
+          <h3 lang="en">How do I get the three starter credits and practice offline?</h3>
+            <p lang="zh-CN">iOS 首次打开即有 3 点，无需登录。安卓可免登录联网领取 3 点设备试用，也可直接用邮箱验证码登录领取新账号赠点。两种方式合计赠送一次。已解锁素材可离线练习；用账号点数解锁新素材时需要联网。</p>
+          <p lang="en">On iOS, three starter credits are available on first launch without signing in. On Android, claim the three credits online without signing in or sign in by email to receive them as a new account. These are two ways to claim the same grant. Unlocked videos work offline. Connect when spending account credits on a new video.</p>
+            <h3 lang="zh-CN">10 点、40 点和永久会员有什么区别？</h3>
+          <h3 lang="en">How do credit packs and Lifetime Membership differ?</h3>
+            <p lang="zh-CN">10 点和 40 点都是按素材解锁的点数包。到账的点数长期有效。永久会员一次买断，解锁新素材不再消耗点数，不自动续费。已购买的点数不能抵扣买断价格。</p>
+          <p lang="en">The 10- and 40-credit packs let you unlock videos individually. Credits do not expire. Lifetime Membership is a one-time purchase with no automatic renewal or credit charge for new materials. Credit purchases do not count toward its price.</p>
+            <h3 lang="zh-CN">iPhone 或 iPad 上怎样购买、恢复或补发？</h3>
+          <h3 lang="en">How do I buy or restore on iPhone or iPad?</h3>
+            <p lang="zh-CN">在「我的点数」中使用 Apple 登录，点数包通过 App Store 购买。购买永久会员后，重装或换机可用原购买 Apple 账号恢复。点数已付款但未到账时，请登录原点数账号，联网打开「点数补发」检查订单，无需再次付款。Apple 商品码在 App Store 兑换。退款请向 Apple 申请；退款确认后，该笔购买中未用的点数会撤回，已解锁的素材仍可继续练习。</p>
+          <p lang="en">Sign in with Apple under My credits to purchase credits through the App Store. To restore Lifetime Membership after reinstalling or changing devices, use the Apple Account that made the purchase. If paid credits are missing, sign in to the original credits account and open Missing credits while online to check the order. Redeem Apple offer codes in the App Store. Request App Store refunds through Apple. A confirmed refund removes unused credits from that purchase. Materials already unlocked remain available for practice.</p>
+            <h3 lang="zh-CN">安卓上怎样兑换、重装或换机？</h3>
+          <h3 lang="en">How do Android codes and device changes work?</h3>
+            <p lang="zh-CN">使用领取商品码时登记的邮箱接收验证码，登录后选择对应的 10 点、40 点或永久会员并输入商品码。查看余额或核对已兑换的点数时，使用同一邮箱。永久会员绑定激活设备，同机重装可恢复；换机或设备标识变化时，请联系支持核验。</p>
+          <p lang="en">Sign in using the verification code sent to the email registered for your product code. Select the matching 10-credit pack, 40-credit pack or Lifetime Membership and enter the product code. Use the same email to check redeemed credits. Android Lifetime Membership is tied to the activated device. You can restore it after reinstalling on that device. Contact support if you change devices or the device identifier changes.</p>
+          </section>
+          <section id="rewards">
+            <h2 lang="zh-CN">邀请与活动</h2>
+          <h2 lang="en">Invitations and campaigns</h2>
+            <h3 lang="zh-CN">iOS 和安卓可以互相邀请吗？</h3>
+          <h3 lang="en">Can iOS and Android users invite each other?</h3>
+            <p lang="zh-CN">可以。受邀好友安装后重新打开原邀请链接，联网用自己的账号登录即可领取。iOS 用 Apple 登录，无需绑定邮箱；安卓用邮箱验证码登录。每个账号限领一次受邀奖励，不能邀请自己。好友领取 2 点，邀请人也得 2 点，邀请人每个北京时间自然月最多获赠 10 点，达到上限后好友仍可领取。</p>
+          <p lang="en">Yes. After installing, the friend reopens the original invitation link and signs in online to claim. On iOS, use Sign in with Apple without linking an email. On Android, sign in with an email code. Each account can accept one invitation and cannot invite itself. The friend receives 2 credits. The inviter also earns 2, up to 10 per calendar month in Beijing time. Reaching the cap does not affect the friend’s reward.</p>
+            <h3 lang="zh-CN">打开邀请链接后没有跳转，或余额还没更新？</h3>
+          <h3 lang="en">What if the link stays in the browser or the reward hasn’t appeared?</h3>
+            <p lang="zh-CN">在微信中，可从右上角菜单选择用默认浏览器打开，再点「在 DanceCopilot 中打开」。安装后要重新打开收到的完整链接。好友已领取时，回到邀请页或「我的点数」即可查看更新，也可在「点数账号」点「刷新余额」。</p>
+          <p lang="en">From WeChat, open the link in your default browser and tap Open DanceCopilot. After installation, reopen the complete link your friend sent. Once the reward is claimed, return to the invitation page or My credits to see the updated balance. You can also refresh the balance on the credit account page.</p>
+            <h3 lang="zh-CN">活动码在哪里领？</h3>
+          <h3 lang="en">Where can I redeem a campaign code?</h3>
+            <p lang="zh-CN">打开活动链接，或在「兑换码」中输入活动码。限时活动会显示赠点数量、截止时间和领取状态，符合条件时登录并确认领取。同一账号同一期活动限领一次，点数到账后不会随活动结束而失效。</p>
+          <p lang="en">Open the campaign link or enter its code under Redeem code. For a limited-time campaign, check the credit amount, deadline and availability, then sign in and confirm your claim. Each account can claim once per campaign. Credits already granted do not expire when the campaign ends.</p>
+          </section>
+          <section id="contact">
+            <h2 lang="zh-CN">联系开发者</h2>
+          <h2 lang="en">Contact the developer</h2>
+            <p lang="zh-CN">发邮件时，请写明 iOS 或安卓、应用版本、操作步骤，以及看到的提示。App 内「反馈与联系」也能找到我们的邮箱和官方账号。</p>
+          <p lang="en">When emailing, include your platform, app version, the steps you took and any message shown. You can also find our email and official social profiles under Feedback &amp; contact in the app.</p>
+            <a class="button" href="mailto:ironunicorn@163.com">ironunicorn@163.com</a>
+          </section>
+          <section>
+            <h2 lang="zh-CN">服务说明</h2>
+          <h2 lang="en">Service information</h2>
+            <p lang="zh-CN">请使用你有权导入、练习和分享的素材。价格和可用商品以购买或兑换时的说明为准。</p>
+          <p lang="en">Use materials you have permission to import, practice with and share. See the purchase or redemption screen for available products and prices.</p>
+            <p lang="zh-CN">iOS 应用适用 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple 标准最终用户许可协议</a>。有关媒体权限、账号删除及数据处理，请查看<a href="../privacy/">隐私政策</a>。</p>
+            <p lang="en">The iOS app uses <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple’s Standard End User License Agreement</a>. For permissions, account deletion and data handling, see our <a href="../privacy/">Privacy Policy</a>.</p>
+          </section>
+        </article>
       </div>
     </main>
 
