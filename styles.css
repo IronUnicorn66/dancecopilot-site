@@ -223,6 +223,47 @@ h1 {
   margin: 20px 0 0;
 }
 
+.apk-heading {
+  margin: 20px 0 0;
+  font-size: 16px;
+}
+
+.apk-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.apk-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 46px;
+  padding: 10px 14px;
+  border: 1px solid #c7d4e4;
+  border-radius: 10px;
+  background: #f7fafe;
+  color: #1f4676;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.apk-link:hover {
+  background: #edf4fc;
+  text-decoration: none;
+}
+
+.apk-link small, .apk-info {
+  display: block;
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.apk-info { margin: 8px 0 0; }
+.apk-info a { color: #395e87; }
+
 .fact {
   margin: 0;
   padding: 18px 20px;

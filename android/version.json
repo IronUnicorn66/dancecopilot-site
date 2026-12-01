@@ -3,7 +3,7 @@
   "version": "1.0.7",
   "minimumSdk": 24,
   "releaseNotes": {
-    "zh": "优化安卓横屏练习布局，八拍缩略图保持四列两行，循环跟练控件随可用高度调整。",
-    "en": "Improved the Android landscape layout. Beat thumbnails stay in four columns and two rows, and loop practice controls adjust to the available height."
+    "zh": "好友领取邀请奖励后，回到邀请页或「我的点数」即可看到更新后的余额。",
+    "en": "After a friend claims your invitation, return to the invitation page or My credits to see your updated balance."
   }
 }
